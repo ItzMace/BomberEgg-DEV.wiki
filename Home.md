@@ -4,7 +4,7 @@
 
 If you are using the latest version of BomberEgg, please use this setup guide:
 
-[https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup](https://github.com/ItzMace/LastMinerStanding-DEV/wiki/Setup)
+[https://github.com/ItzMace/BomberEgg-DEV/wiki/Setup](https://github.com/ItzMace/BomberEgg-DEV/wiki/Setup)
 
 
 ***
